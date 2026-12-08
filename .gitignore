@@ -1,0 +1,6 @@
+venv/
+localPhishDetector/credentials.json
+localPhishDetector/token.json
+localPhishDetector/logs/
+localPhishDetector/processed_emails.json
+__pycache__/
